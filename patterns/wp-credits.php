@@ -25,7 +25,7 @@
       <?php printf(
         /* translators: %s: WordPress link. */
         esc_html__( 'Proudly powered by %s', 'divelo' ),
-        '<a href="' . esc_url( __( 'https://wordpress.org', 'divelo' ) ) . '" rel="nofollow">WordPress</a>'
+        '<a href="' . esc_url( __( 'https://wordpress.org', 'divelo' ) ) . '" target="_blank" rel="nofollow">WordPress</a>'
       );
       ?>
     </p>
