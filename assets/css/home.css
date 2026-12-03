@@ -1,0 +1,193 @@
+/*
+<div class="wp-block-query">
+  
+  <ul class="timeline">
+
+    <li>
+
+      <div class="timeline-item">
+        <div><time>October 27, 2026</time></div>
+        <h2><a href="#">Lorem ipsum</a></h2>
+        <div>
+          <p>Categories</p>
+          <div><a href="#">Uncategorized</a></div>
+        </div>
+        <div>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <a href="#">Read more</a>
+      </div><!-- /.timeline-item -->
+
+    </li>
+
+  </ul><!-- /.timeline -->
+
+  <nav></nav>
+</div><!-- /.wp-block-query -->
+*/
+body.home .wp-block-query { margin-top: 0; }
+
+ul.timeline {
+  position: relative;
+  /* The vertical ruler */
+  background-image: linear-gradient(
+    to right,
+    transparent calc(50% - 3px),
+    var(--wp--preset--color--dvl-grey-300) calc(50% - 3px),
+    var(--wp--preset--color--dvl-grey-300) calc(50% + 3px),
+    transparent calc(50% + 3px)
+  );
+}
+
+ul.timeline * { box-sizing: border-box; }
+
+ul.timeline li {
+  position: relative;
+  background-color: inherit;
+  padding: 20px 40px;
+  width: 50%;
+}
+
+/* The circles on the timeline */
+ul.timeline li::after {
+  content: '';
+  position: absolute;
+  top: 25px;
+  right: -17px;
+  z-index: 1;
+  border: var(--wp--preset--border-radius--dvl-s) solid var(--wp--preset--color--dvl-grey-700);
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  background-color: var(--wp--preset--color--dvl-base);
+}
+
+/* Places the container to the left */
+ul.timeline li:nth-child(odd of :not([style*="display: none"])) {
+  left: 0;
+  padding-left: var(--wp--preset--spacing--dvl-l);
+}
+
+/* Adds arrows to the left container (pointing right) */
+ul.timeline li:nth-child(odd of :not([style*="display: none"]))::before {
+  content: " ";
+  position: absolute;
+  top: 32px;
+  z-index: 1;
+  border: medium solid var(--wp--preset--color--dvl-grey-500);
+  width: 0;
+  height: 0;
+
+  right: 30px;
+  border-width: 10px 0 10px 10px;
+  border-color: transparent transparent transparent var(--wp--preset--color--dvl-grey-500);
+}
+
+/* Places the container to the right */
+ul.timeline li:nth-child(even of :not([style*="display: none"])) {
+  left: 50%;
+  padding-right: var(--wp--preset--spacing--dvl-l);
+}
+
+/* Adds arrows to the right container (pointing left) */
+ul.timeline li:nth-child(even of :not([style*="display: none"]))::before {
+  content: " ";
+  position: absolute;
+  top: 32px;
+  z-index: 1;
+  border: medium solid var(--wp--preset--color--dvl-grey-500);
+  width: 0;
+  height: 0;
+
+  left: 30px;
+  border-width: 10px 10px 10px 0;
+  border-color: transparent var(--wp--preset--color--dvl-grey-500) transparent transparent;
+}
+
+/* Fixes the circle for containers on the right side */
+ul.timeline li:nth-child(even of :not([style*="display: none"]))::after {
+  left: -16px;
+}
+
+/* The actual content */
+.timeline-item {
+  padding: 20px 30px;
+  background-color: var(--wp--preset--color--dvl-grey-300);
+  position: relative;
+  border-radius: 6px;
+}
+
+/* Customizations */
+.timeline-item h2 {
+  margin-block-start: var(--wp--preset--spacing--dvl-xl);
+  margin-block-end: var(--wp--preset--spacing--dvl-l);
+}
+
+.timeline-item figure, .timeline-item .block-editor-media-placeholder {
+  margin-block-end: var(--wp--preset--spacing--dvl-m);
+}
+
+.timeline-item .wp-block-post-date {
+  position: absolute;
+  top: 0;
+  padding: var(--wp--preset--spacing--dvl-m);
+  background-color: var(--wp--preset--color--dvl-grey-500);
+}
+
+ul.timeline li:nth-child(odd of :not([style*="display: none"])) .wp-block-post-date {
+  right: 0;
+  border-radius: 0 var(--wp--preset--border-radius--dvl-s) 0 var(--wp--preset--border-radius--dvl-s);
+}
+
+ul.timeline li:nth-child(even of :not([style*="display: none"])) .wp-block-post-date {
+  left: 0;
+  border-radius: var(--wp--preset--border-radius--dvl-s) 0 var(--wp--preset--border-radius--dvl-s) 0;
+}
+
+@media screen and (max-width: 992px) {
+  /* Moves the vertical line to the left (centered at 31px) */
+  ul.timeline {
+    background-image: linear-gradient(
+      to right,
+      transparent 28px,
+      var(--wp--preset--color--dvl-grey-300) 28px,
+      var(--wp--preset--color--dvl-grey-300) 34px,
+      transparent 34px
+    );
+  }
+
+  /* Makes all items full-width and realigns odd/even items */
+  ul.timeline li:nth-child(odd of :not([style*="display: none"])),
+  ul.timeline li:nth-child(even of :not([style*="display: none"])) {
+    left: 0;
+    width: 100%;
+    padding-left: 70px;
+    padding-right: var(--wp--preset--spacing--dvl-l);
+  }
+
+  /* Points all arrows to the left (overriding both odd and even) */
+  ul.timeline li:nth-child(odd of :not([style*="display: none"]))::before,
+  ul.timeline li:nth-child(even of :not([style*="display: none"]))::before {
+    left: 60px;
+    /* Essential to override right: 30px on odd items */
+    right: auto;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent var(--wp--preset--color--dvl-grey-500) transparent transparent;
+  }
+
+  /* Aligns all circles on the left line */
+  ul.timeline li::after,
+  ul.timeline li:nth-child(even of :not([style*="display: none"]))::after {
+    left: 15px;
+    /* Essential to override the base right: -17px */
+    right: auto;
+  }
+
+  /* Adjusts the date position for even items */
+  ul.timeline li:nth-child(even of :not([style*="display: none"])) .wp-block-post-date,
+  ul.timeline li:nth-child(odd of :not([style*="display: none"])) .wp-block-post-date {
+    left: 0;
+    right: auto;
+    border-radius: 0 var(--wp--preset--border-radius--dvl-s) 0 var(--wp--preset--border-radius--dvl-s);
+  }
+}
