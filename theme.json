@@ -274,7 +274,7 @@
       
       "core/group": {
         "@tablet": {
-          "css": "&.is-layout-flex.is-tablet-flex { flex-direction: column; align-items: stretch; } &.is-layout-flex.is-tablet-flex .is-tablet-none { display: none; }"
+          "css": "&.is-layout-flex.is-tablet-flex { flex-direction: column; align-items: stretch; } &.is-layout-flex.is-tablet-flex .is-tablet-none { display: none !important; }"
         }
       },
 

@@ -16,26 +16,26 @@
     <!-- wp:group {"metadata":{"name":"<?php print esc_attr_x( 'Centered section', 'Block name', 'divelo' ); ?>"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|dvl-l","left":"var:preset|spacing|dvl-l","right":"var:preset|spacing|dvl-l","bottom":"var:preset|spacing|dvl-l"}}},"layout":{"type":"constrained"}} -->
     <div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--dvl-l);padding-right:var(--wp--preset--spacing--dvl-l);padding-bottom:var(--wp--preset--spacing--dvl-l);padding-left:var(--wp--preset--spacing--dvl-l)">
       
-
       <!-- wp:group {"className":"is-tablet-flex","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
       <div class="wp-block-group is-tablet-flex">
-      
-        <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|dvl-s"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"bottom"}} -->
-        <div class="wp-block-group">
+        
+        <!-- wp:group {"className":"is-tablet-none","style":{"spacing":{"blockGap":"var:preset|spacing|dvl-s"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"bottom"}} -->
+        <div class="wp-block-group is-tablet-none">
+          
           <!-- wp:html -->
           <span class="icon has-dvl-xl-font-size">&#xf846;</span>
           <!-- /wp:html -->
 
-          <!-- wp:heading {"level":1,"className":"is-tablet-none","fontSize":"dvl-xl"} -->
-          <h1 class="wp-block-heading is-tablet-none has-dvl-xl-font-size">
+          <!-- wp:heading {"level":1,"fontSize":"dvl-xl"} -->
+          <h1 class="wp-block-heading has-dvl-xl-font-size">
             <?php esc_html_e( 'Recent posts', 'divelo' ); ?>
           </h1>
           <!-- /wp:heading -->
+      
         </div>
         <!-- /wp:group -->
-      
-        <!-- wp:search {"showLabel":false,"placeholder":"<?php print esc_attr_x( 'Search', 'Block name', 'divelo' ); ?>","buttonUseIcon":true} /-->
-      </div>
+
+        <!-- wp:search {"showLabel":false,"placeholder":"<?php print esc_attr_x( 'Search', 'Block name', 'divelo' ); ?>","buttonUseIcon":true,"style":{"layout":{"selfStretch":"fixed","flexSize":"45%"}}} /--></div>
       <!-- /wp:group -->
 
     </div>

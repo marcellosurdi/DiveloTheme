@@ -78,6 +78,7 @@ aside.toc { z-index: 2; }
 .toc li {
   border-left: 5px solid var(--wp--preset--color--dvl-grey-300);
   padding: var(--wp--preset--spacing--dvl-m);
+  margin-bottom: var(--wp--preset--spacing--dvl-m);
 }
 
 .toc li.active {
