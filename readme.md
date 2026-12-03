@@ -1,11 +1,10 @@
 # Divelo
-- Contributors: marcellosurdi
 - Requires at least: 7.1
 - Tested up to: 7.1
 - Requires PHP: 8.0
 - Stable tag: 1.0
 - License: GPLv2 or later
-- License URI: http://www.gnu.org/licenses/gpl-2.0.html
+- [License URI](http://www.gnu.org/licenses/gpl-2.0.html)
 
 
 ## Description
@@ -22,20 +21,19 @@ Key features include:
 - **Typography Style Variations:** Block style variations for paragraphs to structure complex technical content with precision.
 - **Dark Mode Variation:** A built-in dark style variation for the entire site, designed for comfortable reading in low-light environments.
 
-The source code and active development are available on [GitHub](https://github.com/marcellosurdi/divelo).
-
 ## Changelog
 
-### 1.0.1
-- Fixed release date in readme.txt.
-- Removed deprecated `responsive-layout` tag from style.css.
-### 1.0.0
+### 1.0.1 - December 3, 2026
+- Fixed release date in *readme.txt*.
+- Removed deprecated `responsive-layout` tag from *style.css*.
+### 1.0.0 - December 3, 2026
 - Initial release.
 
 
 ## Copyright
 
 Divelo WordPress Theme, (C) 2026 **Marcello Surdi**.
+
 Divelo is distributed under the terms of the GNU GPL.
 
 This program is free software: you can redistribute it and/or modify
@@ -48,7 +46,7 @@ but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
 GNU General Public License for more details.
 
-License: GPLv2 or later. License URI: http://www.gnu.org/licenses/gpl-2.0.html
+License: GPLv2 or later. [License URI](http://www.gnu.org/licenses/gpl-2.0.html)
 
 
 This theme bundles the following third-party resources:
