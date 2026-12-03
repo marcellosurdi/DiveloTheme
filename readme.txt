@@ -27,8 +27,12 @@ The source code and active development are available on [GitHub](https://github.
 
 == Changelog ==
 
-= 1.0 =
-* Released: December 07, 2026
+= 1.0.1 - December 3, 2026 =
+* Fixed release date in readme.txt.
+* Removed deprecated `responsive-layout` tag from style.css.
+
+= 1.0.0 - December 3, 2026 =
+* Initial release.
 
 
 == Copyright ==

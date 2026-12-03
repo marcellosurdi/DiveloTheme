@@ -26,8 +26,11 @@ The source code and active development are available on [GitHub](https://github.
 
 ## Changelog
 
-### 1.0
-- Released: December 07, 2026
+### 1.0.1
+- Fixed release date in readme.txt.
+- Removed deprecated `responsive-layout` tag from style.css.
+### 1.0.0
+- Initial release.
 
 
 ## Copyright
@@ -69,14 +72,14 @@ Source: https://fonts.google.com/specimen/Raleway
 
 Custom icon font ("divelo") generated via [IcoMoon](https://icomoon.io/), bundling icons from the following open-source libraries:
 
-Lucide Icons (whole-word, clock-check, sun, moon, folders, tags, clock-3, calendar-check, chevron-down)
+**Lucide Icons** (whole-word, clock-check, sun, moon, folders, tags, clock-3, calendar-check, chevron-down)
 Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
 License: [ISC License](https://github.com/lucide-icons/lucide/blob/main/LICENSE)
 
-IBM Carbon Icons (chat, document--multiple-01, search--locate)
+**IBM Carbon Icons** (chat, document--multiple-01, search--locate)
 Copyright (c) IBM Corp.
 License: [Apache License 2.0](https://github.com/carbon-design-system/carbon-icons/blob/master/LICENSE)
 
-Teenyicons (home-circle-solid)
+**Teenyicons** (home-circle-solid)
 Copyright (c) Anja van Staden
 License: [MIT License](https://github.com/teenyicons/teenyicons/blob/master/LICENSE)
