@@ -38,7 +38,7 @@
 
 .toc li {
   border-left: 5px solid var(--wp--preset--color--dvl-grey-300);
-  padding: var(--wp--preset--spacing--dvl-l) var(--wp--preset--spacing--dvl-m);
+  padding: var(--wp--preset--spacing--dvl-m);
 }
 
 .toc li.active {
