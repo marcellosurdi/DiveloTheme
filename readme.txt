@@ -16,11 +16,11 @@ and engineering notes.
 
 Key features include:
 
-* **Timeline Home Page:** Present your articles in a clean, chronological timeline layout that makes browsing technical archives effortless.
-* **Native Table of Contents Template:** A dedicated single-post template featuring a built-in Table of Contents to help readers navigate long-form tutorials and documentation.
-* **Developer-Ready Code Styling:** Custom block styles tailored for displaying code snippets cleanly within your articles.
-* **Typography Style Variations:** Block style variations for paragraphs to structure complex technical content with precision.
-* **Dark Mode Variation:** A built-in dark style variation for the entire site, designed for comfortable reading in low-light environments.
+* **Timeline home page:** present your articles in a clean, chronological timeline layout that makes browsing technical archives effortless.
+* **Native table of contents template:** a dedicated single-post template featuring a built-in Table of Contents to help readers navigate long-form tutorials and documentation.
+* **Developer-ready code styling:** custom block styles tailored for displaying code snippets cleanly within your articles.
+* **Typography style variations:** block style variations for paragraphs to structure complex technical content with precision.
+* **Dark mode variation:** a built-in dark style variation for the entire site, designed for comfortable reading in low-light environments.
 
 The source code and active development are available on [GitHub](https://github.com/marcellosurdi/divelo).
 
