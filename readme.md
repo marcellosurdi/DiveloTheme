@@ -21,6 +21,7 @@ Key features include:
 - **Typography style variations:** block style variations for paragraphs to structure complex technical content with precision.
 - **Dark mode variation:** a built-in dark style variation for the entire site, designed for comfortable reading in low-light environments.
 
+A [starter child theme](https://github.com/marcellosurdi/DiveloChildTheme) with Prism.js integration is also available for developers looking to customize and extend the theme.
 
 ## Changelog
 

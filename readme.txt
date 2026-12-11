@@ -23,6 +23,7 @@ Key features include:
 * **Dark mode variation:** a built-in dark style variation for the entire site, designed for comfortable reading in low-light environments.
 
 The source code and active development are available on [GitHub](https://github.com/marcellosurdi/DiveloTheme).
+A [starter child theme](https://github.com/marcellosurdi/DiveloChildTheme) with Prism.js integration is also available for developers looking to customize and extend the theme.
 
 
 == Changelog ==
