@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Notice",
+	"slug": "notice-paragraph",
+	"blockTypes": [
+		"core/paragraph"
+	],
+	"styles": {
+		"css": "& { border-left: 10px solid var(--wp--preset--color--dvl-notice-contrast); padding: var(--wp--preset--spacing--dvl-m) var(--wp--preset--spacing--dvl-s) var(--wp--preset--spacing--dvl-m) var(--wp--preset--spacing--dvl-l); }"
+	}
+}

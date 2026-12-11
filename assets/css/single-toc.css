@@ -1,0 +1,152 @@
+/*
+ * IMPORTANT: This file is only served on the frontend when `SCRIPT_DEBUG` is enabled;
+ * in most instances, the `style.min.css` file will be served. It is not recommended that you
+ * use the Theme File Editor to modify this stylesheet. Instead, add the necessary style
+ * overrides via "Additional CSS" in the Site Editor.
+ */
+
+html {
+  /* Enables native smooth scrolling across the entire site */
+  scroll-behavior: smooth;
+  /* Keeps the scrollbar space reserved */
+  scrollbar-gutter: stable; 
+}
+
+/* Prevents page scrolling */
+body.no-scroll {
+  overflow: hidden;
+}
+
+
+
+
+
+.toc-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  /* Does not block page clicks when hidden */
+  pointer-events: none;
+  background-color: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  width: 100vw;
+  height: 100vh;
+
+  transition: opacity 0.3s ease;
+}
+
+.toc-overlay.show {
+  /* Allows the element to receive clicks normally */
+  pointer-events: auto;
+  opacity: 1;
+}
+
+
+
+
+
+/*
+<aside class="toc">
+  <div class="is-position-sticky">
+    <h3>Contents</h3>
+    <nav>
+      <ul>
+        <li class="active">
+          <a href="#header">Back to top</a>
+        </li>
+      </ul>
+    </nav>
+  </div><!-- /.is-position-sticky -->
+
+  <div class="btn-section">
+    <div class="wp-block-button icon-after icon-chevron-down">
+      <a class="wp-element-button">Contents</a>
+    </div>
+  </div>
+</aside>
+*/
+aside.toc { z-index: 2; }
+
+.toc .is-position-sticky {
+  position: sticky;
+  top: var(--wp-admin--admin-bar--height, 0);
+}
+
+.toc ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+
+  transition: max-height .3s;
+}
+
+.toc li {
+  border-left: 5px solid var(--wp--preset--color--dvl-grey-300);
+  padding: var(--wp--preset--spacing--dvl-m);
+}
+
+.toc li.active {
+  border-left-color: var(--wp--preset--color--dvl-accent);
+  background-color: var(--wp--preset--color--dvl-grey-500);
+  font-weight: bold;
+}
+
+.toc li:last-child {
+  border-bottom: 0;
+  margin-bottom: var(--wp--preset--spacing--dvl-m);
+}
+
+.toc li a {
+  display: block;
+  text-decoration: none;
+
+  transition: transform .2s;
+}
+
+.toc li:not(.active) a:hover {
+  transform: translateX(5px);
+}
+
+body .btn-section {
+  display: none;
+  margin-block-start: 0;
+  pointer-events: none;
+  transform: translateY(-100%);
+
+  transition: transform .3s;
+}
+
+body .btn-section.show {
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* The .md class is set dynamically and replaces @media (width <= 768px) */
+.toc.md {
+  position: fixed;
+  z-index: 3;
+  top: var(--wp-admin--admin-bar--height, 0);
+  left: 0;
+  width: 100%;
+}
+
+@media screen and (max-width: 600px) {
+  .toc.md { top: 0; }
+}
+
+.toc.md ul {
+  max-height: 0;
+  overflow: hidden;
+}
+
+.toc.md h3 {
+  display: none;
+}
+
+body .toc.md .btn-section {
+  position: absolute;
+  display: flex;
+  right: 10px;
+}

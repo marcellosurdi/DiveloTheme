@@ -1,0 +1,369 @@
+/*
+Theme Name: Divelo
+Author: Marcello Surdi
+Author URI: https://www.marcellosurdi.name
+Description: A custom WordPress theme for a developer site
+GitHub Theme URI: https://github.com/marcellosurdi/divelo
+Requires at least: 7.0
+Tested up to: 7.2
+Requires PHP: 7.4
+Version: 1.0.21
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: divelo
+Domain Path: /languages
+Tags: full-site-editing, blog, one-column, two-columns, translation-ready, sticky-post, custom-logo, custom-menu, featured-images, threaded-comments, block-patterns, block-styles, style-variations, editor-style
+*/
+
+/*
+ * IMPORTANT: This file is only served on the frontend when `SCRIPT_DEBUG` is enabled;
+ * in most instances, the `style.min.css` file will be served. It is not recommended that you
+ * use the Theme File Editor to modify this stylesheet. Instead, add the necessary style
+ * overrides via "Additional CSS" in the Site Editor.
+ */
+
+/**
+ * Simple selectors
+ */
+code { 
+  display: inline-block;
+  border-radius: 2px;
+  background-color: var(--wp--preset--color--dvl-grey-300);
+  padding: 2px;
+}
+
+body:not(.wp-admin) input:focus,
+body:not(.wp-admin) textarea:focus {
+  border: 1px solid var(--wp--preset--color--dvl-contrast);
+  background-color: var(--wp--preset--color--dvl-focus);
+}
+
+body:not(.wp-admin) input:focus-visible,
+body:not(.wp-admin) textarea:focus-visible {
+  /* Overrides 'outline: auto', making it sharp-cornered */
+  outline: 1px solid var(--wp--preset--color--dvl-base);
+  outline-offset: 0px;
+}
+
+
+
+
+
+/**
+ * Classes
+ */
+.no-underline a { text-decoration: none; }
+.no-underline a:hover { text-decoration: underline; }
+
+.translate-hover a { display: inline-block; text-decoration: none; transition: transform .2s; }
+.translate-hover a:hover { transform: translateX(5px); }
+a.l-translate:hover, .l-translate a:hover,
+/* Pagination numbers preceding the .current element */
+.wp-block-query-pagination-numbers a.page-numbers:has(~ .page-numbers.current):hover { transform: translateX(-5px); }
+
+body .inline { display: inline; }
+
+/* Lists */
+ul.listview {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+ul.listview li {
+  border-bottom: 1px dashed var(--wp--preset--color--dvl-grey-500);
+}
+
+ul.listview.is-layout-flow li {
+  margin-block-start: 0;
+}
+
+ul.listview a {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--wp--preset--spacing--dvl-m);
+  padding: var(--wp--preset--spacing--dvl-m) var(--wp--preset--spacing--dvl-s);
+  text-decoration: none;
+}
+
+/* Arrows */
+ul.listview a::after {
+  content: "";
+  flex-shrink: 0; 
+  
+  width: 6px;
+  height: 6px;
+  border-right: 1px solid currentColor;
+  border-top: 1px solid currentColor;
+  
+  transform: rotate(45deg);
+}
+
+
+
+
+
+/**
+ * Blocks
+ */
+.wp-site-blocks > * { margin-block-start: 0; }
+.unwrap-part { display: contents; }
+.overlay-menu { margin-top: var(--wp-admin--admin-bar--height, 0px); }
+
+.archive-title-group:has(.wp-block-query-title) {
+  border-bottom: 1px dashed var(--wp--preset--color--dvl-grey-500);
+}
+
+.metadata > * { border: 1px solid var(--wp--preset--color--dvl-grey-500); }
+.archive-title-group:not(:has(.wp-block-query-title)),
+.post-modified-group:not(:has(.wp-block-post-date)),
+.tags-group:not(:has(.wp-block-post-terms)) { display: none; }
+
+.loop-item > * {
+  margin-block-start: var(--wp--preset--spacing--dvl-s);
+}
+
+.content { 
+  /*
+   * Flex items default to min-width: auto, which prevents them from shrinking below their longest content,
+   * forcing the column to expand and ignoring overflow-x
+   */
+  min-width: 0; 
+  overflow-wrap: break-word;
+}
+
+/* Constrain direct child elements (navigation, comments, etc.) to 768px, except post-content */
+.size-support > :not(.wp-block-post-content),
+/* Constrain default blocks inside post-content without special alignments to 768px */
+.size-support > .wp-block-post-content > :where(:not(.alignleft):not(.alignright):not(.alignwide):not(.alignfull)) {
+    max-width: var(--wp--custom--layout--narrow-size); /* 768px */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* core/cite */
+.wp-block-quote {
+  position: relative;
+  border: none;
+  margin: 2.5rem 0;
+  background: transparent;
+  padding: 2rem 2rem 1.5rem 3.5rem;
+}
+
+.wp-block-quote::before {
+  content: "\201C";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  font-size: 5rem;
+  font-family: serif;
+  color: var(--wp--preset--color--dvl-grey-500);
+  line-height: 1;
+}
+
+/* core/code */
+pre.wp-block-code {
+  background: #272822 !important;
+  color: #f8f8f2 !important;
+  border-radius: var(--wp--preset--border-radius--dvl-m);
+  padding: var(--wp--preset--spacing--dvl-m);
+  overflow: auto;
+}
+
+pre.wp-block-code code { 
+  background: inherit; 
+  white-space: pre;
+}
+
+/* core/comments */
+.wp-block-post-comments-form .comment-reply-title::before { 
+  content: "\f419"; 
+  display: inline-block; 
+  padding-right: var(--wp--preset--spacing--dvl-s); 
+  font-family: "divelo";
+}
+
+/* core/navigation, color scheme switcher */
+.wp-block-navigation { z-index: 3; }
+
+button.dvl-theme-toggle span,
+.wp-block-navigation a.wp-block-navigation-item__content { 
+  transition: color 0.3s ease; 
+} 
+
+button.dvl-theme-toggle span:hover,
+button.dvl-theme-toggle span:focus,
+.wp-block-navigation a.wp-block-navigation-item__content:hover, 
+.wp-block-navigation a.wp-block-navigation-item__content:focus { 
+    color: var(--wp--preset--color--dvl-accent) !important; 
+}
+
+/* core/table, pattern divelo/table-responsive */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-responsive table {
+  min-width: 600px;
+}
+
+.table-responsive tr td:first-child { font-weight: bold; }
+
+.wp-block-table thead {
+   border-bottom: 2px solid var(--wp--preset--color--dvl-grey-300);
+}
+
+.wp-block-table tr {
+  border-bottom: 1px solid var(--wp--preset--color--dvl-grey-300);
+}
+
+.wp-block-table th, .wp-block-table td {
+  vertical-align: top;
+  text-align: left;
+  border: none;
+}
+
+
+
+
+
+/**
+ * Color scheme switcher
+ */
+button.dvl-theme-toggle {
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+    color: inherit;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button.dvl-theme-toggle:focus-visible {
+    outline: 2px solid var(--wp--preset--color--dvl-contrast);
+    outline-offset: 2px;
+    background-color: var(--wp--preset--color--dvl-focus);
+    border-radius: 4px;
+}
+
+/* Shows the moon icon by default (light theme) and the sun icon in dark theme */
+.dvl-theme-toggle .icon-sun { display: none; }
+.dvl-theme-toggle .icon-moon { display: inline; }
+
+:root[data-theme="dark"] .dvl-theme-toggle .icon-sun { display: inline; }
+:root[data-theme="dark"] .dvl-theme-toggle .icon-moon { display: none; }
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .dvl-theme-toggle .icon-sun { display: inline; }
+    :root:not([data-theme="light"]) .dvl-theme-toggle .icon-moon { display: none; }
+}
+
+
+
+
+
+/**
+ * Icon font 
+ */
+@font-face {
+    font-family: "divelo";
+    src: url("assets/fonts/divelo.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+/* Turns the <a> tag into a flex container for vertical alignment (frontend only) */
+.icon-before a,
+.icon-after a {
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+/* Applies the icon font to inline <span> tags or only to ::before and ::after pseudo-elements */
+span.icon,
+.icon-before > *:is(.wp-block-navigation-item__content, a)::before,
+.icon-after > *:is(.wp-block-navigation-item__content, a)::after {
+  display: inline-block;
+  font-family: "divelo" !important;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Handles spacing from text */
+.icon-before > *:is(.wp-block-navigation-item__content, a)::before { margin-right: var(--wp--preset--spacing--dvl-s); }
+.icon-after > *:is(.wp-block-navigation-item__content, a)::after { margin-left: var(--wp--preset--spacing--dvl-s); }
+
+/* Generates the icon before or after the text only when the .icon-before or .icon-after class is present */
+.icon-before[class*="icon-home"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f4ad"; }
+.icon-after[class*="icon-home"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f4ad"; }
+.icon-before[class*="icon-chevron-up"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f4fa"; transform: rotate(180deg); }
+.icon-after[class*="icon-chevron-up"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f4fa"; transform: rotate(180deg); }
+.icon-before[class*="icon-chevron-right"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f4fa"; transform: rotate(-90deg); }
+.icon-after[class*="icon-chevron-right"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f4fa"; transform: rotate(-90deg); }
+.icon-before[class*="icon-chevron-down"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f4fa"; }
+.icon-after[class*="icon-chevron-down"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f4fa"; }
+.icon-before[class*="icon-chevron-left"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f4fa"; transform: rotate(90deg); }
+.icon-after[class*="icon-chevron-left"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f4fa"; transform: rotate(90deg); }
+.icon-before[class*="icon-calendar"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f3e4"; }
+.icon-after[class*="icon-calendar"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f3e4"; }
+.icon-before[class*="icon-clock"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f122"; }
+.icon-after[class*="icon-clock"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f122"; }
+.icon-before[class*="icon-categories"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f38c"; }
+.icon-after[class*="icon-categories"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f38c"; }
+.icon-before[class*="icon-tags"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f12f"; }
+.icon-after[class*="icon-tags"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f12f"; }
+.icon-before[class*="icon-search"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f597"; }
+.icon-after[class*="icon-search"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f597"; }
+.icon-before[class*="icon-documents"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f846"; }
+.icon-after[class*="icon-documents"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f846"; }
+.icon-before[class*="icon-comment"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f419"; }
+.icon-after[class*="icon-comment"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f419"; }
+.icon-before[class*="icon-clock-check"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f5f5"; }
+.icon-after[class*="icon-clock-check"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f5f5"; }
+.icon-before[class*="icon-word"] > *:is(.wp-block-navigation-item__content, a)::before { content: "\f454"; }
+.icon-after[class*="icon-word"] > *:is(.wp-block-navigation-item__content, a)::after { content: "\f454"; }
+
+
+
+
+
+/**
+ * Sticky footer at the bottom 
+ */
+.wp-site-blocks { 
+  display: flex; 
+  flex-direction: column;
+  min-height: 100vh; 
+  min-height: 100dvh;
+}
+
+.wp-site-blocks > :last-child { margin-top: auto; } 
+
+body.admin-bar .wp-site-blocks { 
+  min-height: calc(100vh - 32px); 
+  min-height: calc(100dvh - 32px);
+}
+@media screen and (max-width: 782px) { 
+  body.admin-bar .wp-site-blocks { 
+    min-height: calc(100vh - 46px); 
+    min-height: calc(100dvh - 46px);
+  }
+}

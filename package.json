@@ -1,0 +1,25 @@
+{
+  "name": "divelo",
+  "version": "1.0.21",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "watch": "browser-sync start --proxy \"https://divelo.local\" --https --files '**/*.php, **/*.css, **/*.js, **/*.html'",
+    "build:css-root": "postcss style.css -u cssnano --no-map -o style.min.css",
+    "build:css-assets": "postcss assets/css/*.css !assets/css/*.min.css -u cssnano --no-map --base assets/css --dir assets/css --ext .min.css",
+    "build:js": "esbuild main.js assets/js/single-toc.js --minify --outdir=. --outbase=. --out-extension:.js=.min.js",
+    "build": "npm run build:css-root && npm run build:css-assets && npm run build:js",
+    "export": "git archive --format=zip --worktree-attributes --prefix=divelo/ -o ../divelo.zip HEAD"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "cssnano": "^8.0.10",
+    "esbuild": "^0.28.2",
+    "postcss": "^8.5.33",
+    "postcss-cli": "^12.0.0"
+  }
+}

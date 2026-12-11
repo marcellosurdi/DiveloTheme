@@ -1,0 +1,617 @@
+# Copyright (C) 2026 Marcello Surdi
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Divelo 1.0.21\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/divelo\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-11T11:25:42+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: divelo\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Divelo"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A custom WordPress theme for a developer site"
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Marcello Surdi"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.marcellosurdi.name"
+msgstr ""
+
+#: patterns/404.php
+msgctxt "Pattern title"
+msgid "404 page"
+msgstr ""
+
+#: patterns/404.php:24
+msgid "Oops! Page not found"
+msgstr ""
+
+#: patterns/404.php:28
+msgid "The page you requested does not exist or has been moved"
+msgstr ""
+
+#: patterns/404.php:36
+msgid "Back to home"
+msgstr ""
+
+#: patterns/author.php
+#: patterns/home.php
+#: patterns/index.php
+#: patterns/page.php
+#: patterns/search.php
+#: patterns/single-sidebar.php
+#: patterns/single-toc.php
+#: patterns/single.php
+msgctxt "Pattern title"
+msgid "Page body"
+msgstr ""
+
+#: patterns/author.php:13
+#: patterns/home.php:13
+#: patterns/search.php:13
+#: patterns/single.php:13
+msgctxt "Block name"
+msgid "Header"
+msgstr ""
+
+#: patterns/author.php:16
+#: patterns/author.php:37
+#: patterns/single.php:16
+msgctxt "Block name"
+msgid "Narrow content"
+msgstr ""
+
+#: patterns/author.php:19
+msgctxt "Block name"
+msgid "Author name"
+msgstr ""
+
+#: patterns/author.php:34
+#: patterns/footer-image.php:15
+#: patterns/footer-posts.php:13
+#: patterns/footer.php:13
+#: patterns/header-logo.php:12
+#: patterns/header.php:12
+#: patterns/home.php:16
+#: patterns/index.php:13
+#: patterns/page.php:13
+#: patterns/search.php:32
+#: patterns/single-sidebar.php:13
+#: patterns/single-toc.php:13
+#: patterns/single.php:29
+msgctxt "Block name"
+msgid "Centered section"
+msgstr ""
+
+#: patterns/author.php:49
+#: patterns/home.php:66
+#: patterns/index.php:41
+#: patterns/search.php:44
+msgctxt "Block name"
+msgid "Read more"
+msgstr ""
+
+#: patterns/author.php:63
+#: patterns/home.php:81
+#: patterns/index.php:55
+#: patterns/search.php:58
+msgid "There is no content in this section or matching your search yet"
+msgstr ""
+
+#: patterns/footer-image.php
+msgctxt "Pattern title"
+msgid "Footer with image"
+msgstr ""
+
+#: patterns/footer-posts.php
+msgctxt "Pattern title"
+msgid "Footer with recent posts"
+msgstr ""
+
+#: patterns/footer-posts.php:21
+#: patterns/home.php:31
+#: patterns/sidebar.php:32
+msgid "Recent posts"
+msgstr ""
+
+#: patterns/footer-posts.php:27
+#: patterns/home.php:38
+msgid "Search"
+msgstr ""
+
+#: patterns/footer-posts.php:40
+#: patterns/sidebar.php:18
+#: patterns/terms.php:15
+msgid "Categories"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/header-logo.php
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/home.php:50
+msgctxt "Block name"
+msgid "Timeline wrapper"
+msgstr ""
+
+#: patterns/home.php:52
+msgctxt "Block name"
+msgid "Timeline item"
+msgstr ""
+
+#: patterns/home.php:59
+#: patterns/metadata.php:10
+msgctxt "Block name"
+msgid "Article metadata"
+msgstr ""
+
+#: patterns/index.php:16
+#: patterns/page.php:16
+#: patterns/single-sidebar.php:16
+#: patterns/single-toc.php:16
+msgctxt "Block name"
+msgid "Responsive section"
+msgstr ""
+
+#: patterns/index.php:19
+#: patterns/single.php:32
+msgctxt "Block name"
+msgid "Content"
+msgstr ""
+
+#: patterns/index.php:25
+msgctxt "Block name"
+msgid "Archive title"
+msgstr ""
+
+#: patterns/metadata.php
+msgctxt "Pattern title"
+msgid "Article metadata"
+msgstr ""
+
+#: patterns/metadata.php:13
+msgctxt "Block name"
+msgid "Published on"
+msgstr ""
+
+#: patterns/metadata.php:18
+msgid "Published on"
+msgstr ""
+
+#: patterns/metadata.php:27
+msgctxt "Block name"
+msgid "Updated on"
+msgstr ""
+
+#: patterns/metadata.php:32
+msgid "Updated on"
+msgstr ""
+
+#: patterns/metadata.php:43
+msgctxt "Block name"
+msgid "Time to read"
+msgstr ""
+
+#: patterns/metadata.php:48
+msgid "Time to read"
+msgstr ""
+
+#: patterns/metadata.php:57
+msgctxt "Block name"
+msgid "Word count"
+msgstr ""
+
+#: patterns/metadata.php:62
+msgid "Word count"
+msgstr ""
+
+#: patterns/navigation.php
+msgctxt "Pattern title"
+msgid "Navigation"
+msgstr ""
+
+#: patterns/overlay.php
+msgctxt "Pattern title"
+msgid "Mobile menu"
+msgstr ""
+
+#: patterns/overlay.php:13
+msgctxt "Block name"
+msgid "Close button"
+msgstr ""
+
+#: patterns/page-content.php
+#: patterns/post-content.php
+msgctxt "Pattern title"
+msgid "Content"
+msgstr ""
+
+#: patterns/post-author.php
+msgctxt "Pattern title"
+msgid "Post author"
+msgstr ""
+
+#: patterns/post-author.php:10
+msgctxt "Block name"
+msgid "Author"
+msgstr ""
+
+#: patterns/post-author.php:13
+msgctxt "Block name"
+msgid "Name"
+msgstr ""
+
+#: patterns/post-content.php:23
+#: patterns/single.php:39
+msgctxt "Block name"
+msgid "Post navigation"
+msgstr ""
+
+#: patterns/search.php:16
+msgctxt "Block name"
+msgid "Search results title"
+msgstr ""
+
+#: patterns/search.php:27
+msgctxt "Block name"
+msgid "Search"
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/single-toc.php:21
+msgctxt "Block name"
+msgid "Table of contents"
+msgstr ""
+
+#: patterns/single-toc.php:29
+#: patterns/single-toc.php:52
+msgid "Contents"
+msgstr ""
+
+#: patterns/single-toc.php:37
+msgid "Back to top"
+msgstr ""
+
+#: patterns/site-name.php
+msgctxt "Pattern title"
+msgid "Site name"
+msgstr ""
+
+#: patterns/site-name.php:19
+msgid "Privacy policy"
+msgstr ""
+
+#: patterns/table-responsive.php
+msgctxt "Pattern title"
+msgid "Responsive table"
+msgstr ""
+
+#: patterns/terms.php
+msgctxt "Pattern title"
+msgid "Taxonomies"
+msgstr ""
+
+#: patterns/terms.php:10
+msgctxt "Block name"
+msgid "Categories"
+msgstr ""
+
+#: patterns/terms.php:24
+msgctxt "Block name"
+msgid "Tags"
+msgstr ""
+
+#: patterns/terms.php:29
+msgid "Tags"
+msgstr ""
+
+#: patterns/wp-credits.php
+msgctxt "Pattern title"
+msgid "WordPress credits"
+msgstr ""
+
+#. translators: %s: WordPress link.
+#: patterns/wp-credits.php:17
+#, php-format
+msgid "Proudly powered by %s"
+msgstr ""
+
+#: patterns/wp-credits.php:18
+msgid "https://wordpress.org"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Border radius size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Default"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Oswald"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Caption"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Secondary text"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Body"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 3"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 2"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading 1"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Editorial Heading"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Secondary accent"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Accent contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 100"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 300"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 500"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 700"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Grey 900"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Notice"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Notice contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Alert"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Alert contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Focus"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Gradient name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Gradient name"
+msgid "Contrast"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Gradient name"
+msgid "Base"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Accent duotone"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Black and white duotone"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header with site logo"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Mobile menu"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer with recent posts"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer with image"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single posts with table of contents"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single posts with sidebar"
+msgstr ""
+
+#: styles/blocks/heading.json
+msgctxt "Style variation name"
+msgid "Accent underline"
+msgstr ""
+
+#: styles/blocks/paragraph-alert.json
+msgctxt "Style variation name"
+msgid "Alert"
+msgstr ""
+
+#: styles/blocks/paragraph-notice.json
+msgctxt "Style variation name"
+msgid "Notice"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Style variation name"
+msgid "Dark theme"
+msgstr ""
