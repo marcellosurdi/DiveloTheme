@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Divelo 1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/divelo\n"
-"POT-Creation-Date: 2026-12-11T11:25:42+00:00\n"
-"PO-Revision-Date: 2026-12-11 12:26+0100\n"
+"POT-Creation-Date: 2026-12-14T09:54:25+00:00\n"
+"PO-Revision-Date: 2026-12-14 10:56+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: it\n"
@@ -20,20 +20,25 @@ msgstr ""
 msgid "Divelo"
 msgstr "Divelo"
 
+#. Theme URI of the theme
+#. Author URI of the theme
+#: style.css
+msgid "https://www.marcellosurdi.name"
+msgstr "https://www.marcellosurdi.name"
+
 #. Description of the theme
 #: style.css
-msgid "A custom WordPress theme for a developer site"
-msgstr "Un tema WordPress personalizzato per il sito di uno sviluppatore"
+msgid ""
+"A custom Full Site Editing WordPress theme for developers and technical "
+"writers."
+msgstr ""
+"Un tema Full Site Editing WordPress personalizzato per sviluppatori e "
+"redattori tecnici."
 
 #. Author of the theme
 #: style.css
 msgid "Marcello Surdi"
 msgstr "Marcello Surdi"
-
-#. Author URI of the theme
-#: style.css
-msgid "https://www.marcellosurdi.name"
-msgstr "https://www.marcellosurdi.name"
 
 #: patterns/404.php
 msgctxt "Pattern title"
@@ -94,7 +99,8 @@ msgstr "Leggi tutto"
 #: patterns/author.php:63 patterns/home.php:81 patterns/index.php:55
 #: patterns/search.php:58
 msgid "There is no content in this section or matching your search yet"
-msgstr "Non ci sono ancora contenuti in questa sezione o per la ricerca effettuata"
+msgstr ""
+"Non ci sono ancora contenuti in questa sezione o per la ricerca effettuata"
 
 #: patterns/footer-image.php
 msgctxt "Pattern title"

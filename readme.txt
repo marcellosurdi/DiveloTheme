@@ -3,7 +3,7 @@ Contributors: marcellosurdi
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.21
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -22,15 +22,17 @@ Key features include:
 * **Typography style variations:** block style variations for paragraphs to structure complex technical content with precision.
 * **Dark mode variation:** a built-in dark style variation for the entire site, designed for comfortable reading in low-light environments.
 
+You can explore a live demo [on my website](https://www.marcellosurdi.name) to see the theme's layouts, patterns, and style variations in action.
 The source code and active development are available on [GitHub](https://github.com/marcellosurdi/DiveloTheme).
 If you want to customize or extend the theme, check out [Divelo Child](https://github.com/marcellosurdi/DiveloChildTheme), a starter child theme with Prism.js integration.
 
 
 == Changelog ==
 
-= 1.0.21 - December 11, 2026 =
+= 1.1.0 - December 14, 2026 =
 * Added author archive template.
 * Updated single post templates: set the default template to a single-column layout with full support for block-level layout widths defined in theme.json.
+* Minor CSS fixes and improvements.
 
 = 1.0.17 - December 9, 2026 =
 * Added new one column template for posts.
