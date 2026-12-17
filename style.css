@@ -24,7 +24,7 @@ Tags: full-site-editing, blog, one-column, two-columns, translation-ready, stick
 /**
  * Simple selectors
  */
-code { 
+code {
   display: inline-block;
   border-radius: 2px;
   background-color: var(--wp--preset--color--dvl-grey-300);

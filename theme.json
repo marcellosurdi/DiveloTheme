@@ -189,12 +189,22 @@
 
       "core/group": {
         "border": {
-          "radius": true
+          "radius": true,
+          "width": true,
+          "color": true
         },
 
         "dimensions": {
           "minWidth": true,
           "minHeight": true
+        }
+      },
+
+      "core/paragraph": {
+        "border": {
+          "radius": true,
+          "width": true,
+          "color": true
         }
       }
     }
