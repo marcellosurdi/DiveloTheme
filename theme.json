@@ -177,13 +177,9 @@
     "blocks": {
       "core/button": {
         "border": {
-          "radius": true
-        }
-      },
-
-      "core/column": {
-        "dimensions": {
-          "width": true
+          "radius": true,
+          "width": true,
+          "color": true
         }
       },
 
@@ -197,6 +193,14 @@
         "dimensions": {
           "minWidth": true,
           "minHeight": true
+        }
+      },
+
+      "core/list-item": {
+        "border": {
+          "radius": true,
+          "width": true,
+          "color": true
         }
       },
 
