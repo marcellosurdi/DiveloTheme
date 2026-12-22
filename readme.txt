@@ -31,7 +31,7 @@ If you want to customize or extend the theme, check out [Divelo Child](https://g
 
 = 1.1.0 - December 14, 2026 =
 * Added author archive template.
-* Updated single post templates: set the default template to a single-column layout with full support for block-level layout widths defined in theme.json.
+* Set the default template to a single-column layout with full support for block-level layout widths defined in theme.json.
 * Minor CSS fixes and improvements.
 
 = 1.0.17 - December 9, 2026 =

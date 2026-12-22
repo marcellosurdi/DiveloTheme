@@ -6,7 +6,7 @@ Description: A custom Full Site Editing WordPress theme for developers and techn
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 1.1.0
+Version: 1.1.5
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: divelo
@@ -40,9 +40,8 @@ body:not(.wp-admin) textarea:focus {
 
 body:not(.wp-admin) input:focus-visible,
 body:not(.wp-admin) textarea:focus-visible {
-  /* Overrides 'outline: auto', making it sharp-cornered */
-  outline: 1px solid var(--wp--preset--color--dvl-base);
   outline-offset: 0px;
+  outline: 0;
 }
 
 
