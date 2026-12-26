@@ -55,6 +55,10 @@ ul.timeline li {
   width: 50%;
 }
 
+ul.timeline li:not(:first-child) {
+  margin-top: -200px;
+}
+
 /* The circles on the timeline */
 ul.timeline li::after {
   content: '';
@@ -188,6 +192,10 @@ ul.timeline li.sticky .timeline-item .wp-block-post-date {
       var(--wp--preset--color--dvl-grey-300) 34px,
       transparent 34px
     );
+  }
+
+  ul.timeline li:not(:first-child) {
+    margin-top: 0;
   }
 
   /* Makes all items full-width and realigns odd/even items */

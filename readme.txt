@@ -10,17 +10,15 @@ License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 == Description ==
 
-Divelo is a minimalist, two-column Full Site Editing (FSE) theme built specifically for developers, software engineers, and technical writers. 
-Designed with a strong focus on readability and clean typography, it provides a distraction-free environment for sharing tutorials, documentation, 
-and engineering notes.
+Divelo is a minimalist Full Site Editing (FSE) theme with single and two columns, built specifically for developers, software engineers, and technical writers. 
+Designed with a strong focus on readability and clean typography, it provides a distraction-free environment for sharing tutorials, documentation, and engineering notes.
 
 Key features include:
 
 * **Timeline home page:** present your articles in a clean, chronological timeline layout that makes browsing technical archives effortless.
 * **Native table of contents template:** a dedicated single-post template featuring a built-in Table of Contents to help readers navigate long-form tutorials and documentation.
-* **Developer-ready code styling:** custom block styles tailored for displaying code snippets cleanly within your articles.
-* **Typography style variations:** block style variations for paragraphs to structure complex technical content with precision.
 * **Dark mode variation:** a built-in dark style variation for the entire site, designed for comfortable reading in low-light environments.
+* **Developer-ready code styling:** custom block styles tailored for displaying code snippets cleanly within your articles.
 
 You can explore a live demo [on my website](https://www.marcellosurdi.name) to see the theme's layouts, patterns, and style variations in action.
 The source code and active development are available on [GitHub](https://github.com/marcellosurdi/DiveloTheme).
@@ -28,6 +26,10 @@ If you want to customize or extend the theme, check out [Divelo Child](https://g
 
 
 == Changelog ==
+
+= 1.1.6 - December 26, 2026 =
+* Reduced post spacing on the homepage.
+* Refreshed screenshot.png.
 
 = 1.1.0 - December 14, 2026 =
 * Added author archive template.
